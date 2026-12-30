@@ -177,7 +177,7 @@ function Men() {
 
       let response =
         await fetch(
-          "http://localhost:5000/api/products?gender=Men"
+          "https://orgos-backend-545t.onrender.com/api/products?gender=Men"
         );
 
 
@@ -298,7 +298,7 @@ function Men() {
     }
 
 
-    return `http://localhost:5000${image}`;
+    return `https://orgos-backend-545t.onrender.com ${image}`;
 
   };
 
