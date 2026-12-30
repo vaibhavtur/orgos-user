@@ -77,7 +77,7 @@ function FuturePrice() {
       setLoadingProducts(true);
 
       let response = await fetch(
-        "http://localhost:5000/api/products"
+        "https://orgos-backend-545t.onrender.com/api/products"
       );
 
       let data = await response.json();
@@ -275,7 +275,7 @@ function FuturePrice() {
 
       let response =
         await fetch(
-          `http://localhost:5000/api/products/${alertItem.productId}`
+          `https://orgos-backend-545t.onrender.com/api/products/${alertItem.productId}`
         );
 
 
@@ -445,7 +445,7 @@ function FuturePrice() {
 
         let response =
           await fetch(
-            `http://localhost:5000/api/products/${alertItem.productId}`
+            `https://orgos-backend-545t.onrender.com/api/products/${alertItem.productId}`
           );
 
 
