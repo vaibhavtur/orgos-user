@@ -98,7 +98,7 @@ function Accessories() {
       return image;
     }
 
-    return `http://localhost:5000${image}`;
+    return `https://orgos-backend-545t.onrender.com${image}`;
 
   };
 
@@ -176,7 +176,7 @@ function Accessories() {
 
       let response =
         await fetch(
-          "http://localhost:5000/api/products"
+          "https://orgos-backend-545t.onrender.com/api/products"
         );
 
 
